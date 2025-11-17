@@ -1,0 +1,9 @@
+static/dist/
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea
+
+data
